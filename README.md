@@ -191,6 +191,22 @@ NativeMarket.search({
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-app-update`](https://github.com/Cap-go/capacitor-app-update) ([docs](https://capgo.app/docs/plugins/app-update/)) — Need more than Opening Google Play Store and Apple App Store app listings (`openAppStore` in `app-update` vs `openStoreListing` + `openDevPage`/`openCollection`/`search` in `native-market`)? `@capgo/capacitor-app-update` includes this plus Google Play In-App Update SDK (immediate & flexible update flows with install progress) and App Store version-availability checks (`getAppUpdateInfo`).
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-in-app-review`](https://github.com/Cap-go/capacitor-in-app-review) ([docs](https://capgo.app/docs/plugins/in-app-review/)) — Use `capacitor-in-app-review` to prompt for ratings natively inside the app, or `capacitor-native-market` to deep-link users directly to your store listing/developer page.
+- [`@capgo/capacitor-android-inline-install`](https://github.com/Cap-go/capacitor-android-inline-install) ([docs](https://capgo.app/docs/plugins/android-inline-install/)) — Use `capacitor-android-inline-install` for in-app Play Store install overlays (eligible apps) or `capacitor-native-market` to open external Play Store / App Store pages.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`openStoreListing(...)`](#openstorelisting)
