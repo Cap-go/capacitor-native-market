@@ -202,7 +202,6 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 
 - [`@capgo/capacitor-in-app-review`](https://github.com/Cap-go/capacitor-in-app-review) ([docs](https://capgo.app/docs/plugins/in-app-review/)) — Use `capacitor-in-app-review` to prompt for ratings natively inside the app, or `capacitor-native-market` to deep-link users directly to your store listing/developer page.
 - [`@capgo/capacitor-android-inline-install`](https://github.com/Cap-go/capacitor-android-inline-install) ([docs](https://capgo.app/docs/plugins/android-inline-install/)) — Use `capacitor-android-inline-install` for in-app Play Store install overlays (eligible apps) or `capacitor-native-market` to open external Play Store / App Store pages.
-
 <!-- capgo-related-plugins:end -->
 
 ## API
