@@ -1,6 +1,10 @@
-# Capacitor Native Market Plugin
+# Capacitor Native Market Plugin: Open App Store and Google Play Pages
+
+<a id="capacitor-native-market-plugin"></a>
 
 Send users to your app's store page from your Capacitor app, to rate it, update it or discover your other apps on the App Store and Google Play.
+
+`@capgo/capacitor-native-market` is a Capacitor plugin for iOS and Android, usable in Ionic and plain Capacitor apps. Store listings and store search work on both platforms, and on iOS the plugin looks up your App Store ID from the bundle ID, so you pass the same `appId` everywhere. Developer pages, collections and Editor's choice pages are Android only. Not available on web.
 
 <a href="https://capgo.app/?ref=plugin_native_market"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-native-market" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -57,9 +61,11 @@ Maintenance Status: Actively Maintained
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/native-market/
+Read the full [Capacitor Native Market plugin documentation](https://capgo.app/docs/plugins/native-market/) on the Capgo docs, or start with the [Capacitor Native Market getting started guide](https://capgo.app/docs/plugins/native-market/getting-started/).
 
-## Compatibility
+<a id="compatibility"></a>
+
+## Capacitor version compatibility
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -71,20 +77,11 @@ The most complete doc is available here: https://capgo.app/docs/plugins/native-m
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
+Upgrading an existing app from v8? Read [Migrating from v8 to v9](#migrating-from-v8-to-v9) before you run the install command, because v9 needs Capacitor 9 installed in the same step.
 
-v9 of `@capgo/capacitor-native-market` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+<a id="installation"></a>
 
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-native-market@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Installation
+## Install the Capacitor Native Market plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -126,7 +123,9 @@ Android Platform: No further action required.
 
 No configuration required for this plugin
 
-## Supported methods
+<a id="supported-methods"></a>
+
+## Supported methods on iOS and Android
 
 | Name                 | Android | iOS | Web |
 | :------------------- | :------ | :-- | :-- |
@@ -136,7 +135,9 @@ No configuration required for this plugin
 | openEditorChoicePage | ✅      | ❌  | ❌  |
 | search               | ✅      | ✅  | ❌  |
 
-## Usage
+<a id="usage"></a>
+
+## Usage: open the App Store or Google Play from your app
 
 ```typescript
 import { NativeMarket } from '@capgo/capacitor-native-market';
@@ -189,6 +190,19 @@ NativeMarket.search({
 });
 ```
 
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-native-market` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-native-market@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -204,7 +218,9 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-android-inline-install`](https://github.com/Cap-go/capacitor-android-inline-install) ([docs](https://capgo.app/docs/plugins/android-inline-install/)) — Use `capacitor-android-inline-install` for in-app Play Store install overlays (eligible apps) or `capacitor-native-market` to open external Play Store / App Store pages.
 <!-- capgo-related-plugins:end -->
 
-## API
+<a id="api"></a>
+
+## Capacitor Native Market plugin API
 
 <docgen-index>
 
