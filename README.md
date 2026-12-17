@@ -4,7 +4,7 @@
 
 Send users to your app's store page from your Capacitor app, to rate it, update it or discover your other apps on the App Store and Google Play.
 
-`@capgo/capacitor-native-market` is a Capacitor plugin for iOS and Android, usable in Ionic and plain Capacitor apps. Store listings and store search work on both platforms, and on iOS the plugin looks up your App Store ID from the bundle ID, so you pass the same `appId` everywhere. Developer pages, collections and Editor's choice pages are Android only. Not available on web.
+`@capgo/capacitor-native-market` is a Capacitor plugin for iOS and Android, usable in Ionic and plain Capacitor apps. Store listings and store search work on both platforms, and on iOS the plugin looks up your App Store ID from the bundle ID you pass as `appId`. On Android, `appId` is the package name, so pass the platform-specific value when your iOS bundle ID and Android package name differ. Developer pages, collections and Editor's choice pages are Android only. Not available on web.
 
 <a href="https://capgo.app/?ref=plugin_native_market"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-native-market" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
