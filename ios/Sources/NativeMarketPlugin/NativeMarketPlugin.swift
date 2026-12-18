@@ -33,7 +33,7 @@ extension UIApplication: NativeMarketURLOpening {}
  */
 @objc(NativeMarket)
 public class NativeMarket: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.1"
+    private let pluginVersion: String = "9.0.2"
     public let identifier = "NativeMarketPlugin"
     public let jsName = "NativeMarket"
     public let pluginMethods: [CAPPluginMethod] = [
